@@ -4,6 +4,12 @@ A user-defined model (UDM) replicating the WECC REGFM_A1 model from the
 standard PSS/E library (available natively from PSS/E 36 onwards), 
 backported for compatibility with PSS/E versions 33, 34, and 35.
 
+## Downloads
+
+[![Latest Release](https://img.shields.io/github/v/release/abdul-npcc/REGFMA1-PSSE-UDM)](https://github.com/abdul-npcc/REGFMA1-PSSE-UDM/releases/latest)
+
+Download the latest REGFMA1 UDM for PSS/E 33, 34 and 35 from the [Releases page](https://github.com/abdul-npcc/REGFMA1-PSSE-UDM/releases/latest).
+
 ## Background
 REGFM_A1 is a generic droop-controlled grid-forming inverter model developed by Wei Du, Pacific Northwest National Laboratory.
 This implementation was developed independently from the published model specification to make the model accessible to 
